@@ -1,0 +1,2046 @@
+{
+    "site_logo": "",
+    "seatable_api_token": "e490c097e13a94275fb2b7366f6075be9a91cdd3",
+    "seatable_base_token": "",
+    "seatable_server_url": "https://seatable19699.hostkey.in",
+    "seatable_table_name": "Responses",
+    "forms": {
+        "worker": {
+            "title": "Welcome To Worker Submitted Forms",
+            "access_token": "ff0b2256605198c3",
+            "cooldown_hours": 0,
+            "description": "Hi Team\r\nThese forms are designed to streamline your work. All submissions are reviewed by the Owner, AI, and our 5-person team.\r\n\r\nInstructions:\r\n\r\nSelect your worker type.\r\n\r\nEnter your character code.\r\n\r\nUse your correct password—work without a password will not be counted and may create issues.",
+            "popup_question": {
+                "id": "q_181e0150",
+                "label": "Working Problem",
+                "seatable_column": "Working Problem",
+                "detail": "",
+                "type": "text",
+                "options": [
+                    ""
+                ],
+                "required": false,
+                "enabled": true,
+                "allow_image": true
+            },
+            "questions": [
+                {
+                    "id": "q_fa6127a8",
+                    "label": "Worker Chracter Code",
+                    "seatable_column": "Worker Character Code",
+                    "detail": "",
+                    "type": "search_selection",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": true,
+                    "options": [
+                        ""
+                    ]
+                },
+                {
+                    "id": "q_aba94f9e",
+                    "label": "Worker Type",
+                    "seatable_column": "Worker Type",
+                    "detail": "Ap kon si team ma work kar rhay ha ?",
+                    "type": "dropdown",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Whatsapp Group Adding",
+                        "Whatsapp Group Finding",
+                        "Social Media Performance",
+                        "Social Group Finding"
+                    ]
+                },
+                {
+                    "id": "q_1dc46d8f",
+                    "label": "Enter Correct Password",
+                    "seatable_column": "Worker Password (Submitted)",
+                    "detail": "Kindly makesure apna correct password likhein, kyun ke wrong password se work count nahi hoga",
+                    "type": "text",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false
+                },
+                {
+                    "id": "q_a7b32b38",
+                    "label": "Temporary Number Restriction Today? ",
+                    "seatable_column": "Number Restriction",
+                    "detail": "Kya apka number Aj temporary Restricted howa ha ? ",
+                    "type": "dropdown",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_69e92c30",
+                    "label": "Number Banned Today? ",
+                    "seatable_column": "BAN NUMBER",
+                    "detail": "Kya apka Number Aj Ban Hai?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_af2e00d7",
+                    "label": "Number Banned & Reason",
+                    "seatable_column": "Number",
+                    "detail": "yahan wo number likhein jo ban hua ha and uski reason bhi likhein ",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Number Banned Today? ",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_ec297eea",
+                    "label": "Screenshot of Banned Number",
+                    "seatable_column": "Ban Number Image",
+                    "detail": "Kindly apne ban huye number ka screenshot share karein",
+                    "type": "file",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Number Banned Today? ",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_cdfd7c89",
+                    "label": "Group Banned? ",
+                    "seatable_column": "BanGroup",
+                    "detail": "Kya aaj aapka koi bhi group ban hua hai?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_c55520cd",
+                    "label": "Numbers Added?",
+                    "seatable_column": "Number adding",
+                    "detail": "Abhi aapne kitne number add kiye hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_edaac058",
+                    "label": "Group Screenshots",
+                    "seatable_column": "Whatsapp Adding Attachments",
+                    "detail": "Yahan just apne group ki before aur after screenshot add karein, jismein aaj aapne kaam kiya hai",
+                    "type": "file",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Numbers Added?",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_f025555a",
+                    "label": "Posted in Groups?",
+                    "seatable_column": "Posting in groups",
+                    "detail": "Kya aapne abhi Facebook groups mein posting ki hai?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_59360a13",
+                    "label": "Group Post Count ",
+                    "seatable_column": "Total number of posting ?",
+                    "detail": "Posted in groups mein abhi kitni postings ki hain? (max 5)",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Posted in Groups? ",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_7b1105ac",
+                    "label": "Enter your Post Link 1",
+                    "seatable_column": "Enter your Post Link 1",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Post Count",
+                        "value": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_5b9121f8",
+                    "label": "Enter your Post Link 2",
+                    "seatable_column": "Enter your Post Link 2",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Post Count",
+                        "value": [
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_41a8a8c9",
+                    "label": "Enter your Post Link 3",
+                    "seatable_column": "Enter your Post Link 3",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Post Count",
+                        "value": [
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_54228cc3",
+                    "label": "Enter your Post Link 4",
+                    "seatable_column": "Enter your Post Link 4",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Post Count",
+                        "value": [
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_b5b5f97d",
+                    "label": "Enter your Post Link 5",
+                    "seatable_column": "Enter your Post Link 5",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Post Count",
+                        "value": [
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_8c600b11",
+                    "label": "Group Commenting",
+                    "seatable_column": "Group Commenting work",
+                    "detail": "Kya aapne groups mein commenting ka kaam kiya hai?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_c80430b8",
+                    "label": "Commented Groups ",
+                    "seatable_column": "Group Commenting",
+                    "detail": "Abhi aapne kitne groups mein commenting ki hai?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Commenting",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_7fd519dd",
+                    "label": "1 Group Commenting Url ( for team ) ",
+                    "seatable_column": "1 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_3ea8cc7b",
+                    "label": "2 Group Commenting Url ( for team ) ",
+                    "seatable_column": "2 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_170408ef",
+                    "label": "3 Group Commenting Url ( for team ) ",
+                    "seatable_column": "3 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_f26a729d",
+                    "label": "4 Group Commenting Url ( for team ) ",
+                    "seatable_column": "4 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_5126de8b",
+                    "label": "5 Group Commenting Url ( for team ) ",
+                    "seatable_column": "5 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_6b153d45",
+                    "label": "6 Group Commenting Url ( for team ) ",
+                    "seatable_column": "6 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_651b5eaf",
+                    "label": "7 Group Commenting Url ( for team ) ",
+                    "seatable_column": "7 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "7",
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_6353f019",
+                    "label": "8 Group Commenting Url ( for team ) ",
+                    "seatable_column": "8 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "8",
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_f9627b70",
+                    "label": "9 Group Commenting Url ( for team ) ",
+                    "seatable_column": "9 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "9",
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_cd61f84e",
+                    "label": "10 Group Commenting Url ( for team ) ",
+                    "seatable_column": "10 Group Commenting Url ( for team )",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Groups",
+                        "value": [
+                            "10"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_3f5e1634",
+                    "label": "Group posting Comments",
+                    "seatable_column": "Group posting Comments",
+                    "detail": "Kya aapne group postings par comments kiye hain?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_3d7199e6",
+                    "label": "Commented Posts",
+                    "seatable_column": "Total Comment in Group Posting",
+                    "detail": "Abhi aapne kitne posts par comment kiya hai?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group posting Comments",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_49ee771d",
+                    "label": "Comment Proof",
+                    "seatable_column": "Proof of Group Posting Comment",
+                    "detail": "Jitne bhi comments aapne kiye hain, unke proof ke liye screenshot add karein. Make sure har comment ka screenshot yahan add karein aur sirf wahi count hongy",
+                    "type": "file",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Commented Posts",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_bb75bfa3",
+                    "label": "Specific Replies",
+                    "seatable_column": "Specific Replies",
+                    "detail": "Kya aapne comments mein specific team comments par replies kiye hain?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_405bd927",
+                    "label": "Total Comments",
+                    "seatable_column": "Total Replies Comments",
+                    "detail": "Abhi aapne kitne comments kiye hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Specific Replies",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_1fc80afb",
+                    "label": "Replies Commenting Proof",
+                    "seatable_column": "Replies Commenting Proof",
+                    "detail": "Jitne bhi comments aapne kiye hain, unke proof ke liye screenshot add karein. Make sure har comment ka screenshot yahan add karein aur sirf wahi count hongy",
+                    "type": "file",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Total Comments",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_d3b201d9",
+                    "label": "WhatsApp Group Link",
+                    "seatable_column": "Enter Whatsapp Group Link",
+                    "detail": "Yahan apne WhatsApp group ka link add karein",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_972616b4",
+                    "label": "WhatsApp Group Name",
+                    "seatable_column": "WhatsApp Group Name",
+                    "detail": "Yahan apne WhatsApp group ka name likhein",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_86c49930",
+                    "label": "Group Owner Number",
+                    "seatable_column": "Group Owner Number",
+                    "detail": "WhatsApp group ke owner ka number likhein",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_78a308a6",
+                    "label": "Audience Country",
+                    "seatable_column": "Audience Country",
+                    "detail": "WhatsApp group ki audience mein zyada tar members kaunsi country se hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_87fd0804",
+                    "label": "Group Member Reaction Ratio(%) ",
+                    "seatable_column": "Group Member Reaction Ratio(%)",
+                    "detail": "",
+                    "type": "rating",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_a9104f33",
+                    "label": "Group Member Active Ratio ( %)",
+                    "seatable_column": "Group Member Active Ratio ( %)",
+                    "detail": "",
+                    "type": "rating",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_fc6a25c0",
+                    "label": "Groups to Add",
+                    "seatable_column": "Groups to add",
+                    "detail": "Abhi aap kitne Facebook groups add karna chahte hain? (max 5)",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Group Finding"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_b5fa8250",
+                    "label": "Group Type 1",
+                    "seatable_column": "Group Type 1",
+                    "detail": "Kaunsa Facebook group aap add kar rahe hain, uski type select karein.",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1) Data Entry",
+                        "2) Virtual Assistant",
+                        "3) Call Center",
+                        "4) Content Writing",
+                        "5) Graphic Design",
+                        "6) Micro-tasks",
+                        "7) Blog post rewriting",
+                        "8) Logo design (norm)",
+                        "9) Light editing (high)",
+                        "10) Poetry / Shayari / Literary Groups (low)",
+                        "11) 💸 Earn Online / Work from Home Pakistan Groups (high)",
+                        "12) Student & University Groups (high)",
+                        "13) 😂 Meme / Timepass / Entertainment Groups (low)"
+                    ],
+                    "condition": {
+                        "field": "Groups to Add",
+                        "value": [
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_a78be580",
+                    "label": "Group Link 1",
+                    "seatable_column": "Group Link 1",
+                    "detail": "Yahan apne group ka link dalna hai",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Type 1",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_fcc911fe",
+                    "label": "Total Member In Group ",
+                    "seatable_column": "Total Member Group 1",
+                    "detail": " Facebook group mein total kitne members hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Link 1",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_c42b982f",
+                    "label": "Group Type 2",
+                    "seatable_column": "Group Type 2",
+                    "detail": "Kaunsa Facebook group aap add kar rahe hain, uski type select karein.",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1) Data Entry",
+                        "2) Virtual Assistant",
+                        "3) Call Center",
+                        "4) Content Writing",
+                        "5) Graphic Design",
+                        "6) Micro-tasks",
+                        "7) Blog post rewriting",
+                        "8) Logo design (norm)",
+                        "9) Light editing (high)",
+                        "10) Poetry / Shayari / Literary Groups (low)",
+                        "11) 💸 Earn Online / Work from Home Pakistan Groups (high)",
+                        "12) Student & University Groups (high)",
+                        "13) 😂 Meme / Timepass / Entertainment Groups (low)"
+                    ],
+                    "condition": {
+                        "field": "Groups to Add",
+                        "value": [
+                            "2",
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_d20bbf74",
+                    "label": "Group Link 2",
+                    "seatable_column": "Group Link 2",
+                    "detail": "Yahan apne group ka link dalna hai",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Type 2",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_a698c005",
+                    "label": "Total Member In Group ",
+                    "seatable_column": "Total Membar in Group 2",
+                    "detail": " Facebook group mein total kitne members hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Link 2",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_55633cab",
+                    "label": "Group Type 3",
+                    "seatable_column": "Group Type 3",
+                    "detail": "Kaunsa Facebook group aap add kar rahe hain, uski type select karein.",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1) Data Entry",
+                        "2) Virtual Assistant",
+                        "3) Call Center",
+                        "4) Content Writing",
+                        "5) Graphic Design",
+                        "6) Micro-tasks",
+                        "7) Blog post rewriting",
+                        "8) Logo design (norm)",
+                        "9) Light editing (high)",
+                        "10) Poetry / Shayari / Literary Groups (low)",
+                        "11) 💸 Earn Online / Work from Home Pakistan Groups (high)",
+                        "12) Student & University Groups (high)",
+                        "13) 😂 Meme / Timepass / Entertainment Groups (low)"
+                    ],
+                    "condition": {
+                        "field": "Groups to Add",
+                        "value": [
+                            "3",
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_98b40d53",
+                    "label": "Group Link 3",
+                    "seatable_column": "Group Link 3",
+                    "detail": "Yahan apne group ka link dalna hai",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Type 3",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_3c300568",
+                    "label": "Total Member In Group ",
+                    "seatable_column": "Total Membar in Group 3",
+                    "detail": " Facebook group mein total kitne members hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Link 3",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_f2ba43e3",
+                    "label": "Group Type 4",
+                    "seatable_column": "Group Type 4",
+                    "detail": "Kaunsa Facebook group aap add kar rahe hain, uski type select karein.",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1) Data Entry",
+                        "2) Virtual Assistant",
+                        "3) Call Center",
+                        "4) Content Writing",
+                        "5) Graphic Design",
+                        "6) Micro-tasks",
+                        "7) Blog post rewriting",
+                        "8) Logo design (norm)",
+                        "9) Light editing (high)",
+                        "10) Poetry / Shayari / Literary Groups (low)",
+                        "11) 💸 Earn Online / Work from Home Pakistan Groups (high)",
+                        "12) Student & University Groups (high)",
+                        "13) 😂 Meme / Timepass / Entertainment Groups (low)"
+                    ],
+                    "condition": {
+                        "field": "Groups to Add",
+                        "value": [
+                            "4",
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_e054643d",
+                    "label": "Group Link 4",
+                    "seatable_column": "Group Link 4",
+                    "detail": "Yahan apne group ka link dalna hai",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Type 4",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_015f5a7a",
+                    "label": "Total Member In Group ",
+                    "seatable_column": "Total Membar in Group 4",
+                    "detail": " Facebook group mein total kitne members hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Link 4",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_6ed81eb4",
+                    "label": "Group Type 5",
+                    "seatable_column": "Group Type 5",
+                    "detail": "Kaunsa Facebook group aap add kar rahe hain, uski type select karein.",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1) Data Entry",
+                        "2) Virtual Assistant",
+                        "3) Call Center",
+                        "4) Content Writing",
+                        "5) Graphic Design",
+                        "6) Micro-tasks",
+                        "7) Blog post rewriting",
+                        "8) Logo design (norm)",
+                        "9) Light editing (high)",
+                        "10) Poetry / Shayari / Literary Groups (low)",
+                        "11) 💸 Earn Online / Work from Home Pakistan Groups (high)",
+                        "12) Student & University Groups (high)",
+                        "13) 😂 Meme / Timepass / Entertainment Groups (low)"
+                    ],
+                    "condition": {
+                        "field": "Groups to Add",
+                        "value": [
+                            "5"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_7954a13f",
+                    "label": "Group Link 5",
+                    "seatable_column": "Group Link 5",
+                    "detail": "Yahan apne group ka link dalna hai",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Type 5",
+                        "value": [
+                            ""
+                        ]
+                    }
+                },
+                {
+                    "id": "q_519a290b",
+                    "label": "Total Member In Group ",
+                    "seatable_column": "Total Membar in Group 5",
+                    "detail": " Facebook group mein total kitne members hain?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Group Link 4",
+                        "value": [
+                            ""
+                        ]
+                    }
+                }
+            ],
+            "questions_per_page": "3"
+        },
+        "worker_details": {
+            "title": "Workers Detail",
+            "access_token": "a1b2c3d4e5f6g7h8",
+            "cooldown_hours": 0,
+            "description": "Please provide your detailed information for the system records.",
+            "questions": [
+                {
+                    "id": "qd_1",
+                    "label": "Select Your Desigination",
+                    "seatable_column": "",
+                    "detail": "Yha apna role select krna ha",
+                    "type": "dropdown",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Manager",
+                        "HR"
+                    ]
+                },
+                {
+                    "id": "qd_2",
+                    "label": "Worker Name",
+                    "seatable_column": "Worker Name",
+                    "detail": "Yha worker ka name likhein",
+                    "type": "text",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Select Your Desigination",
+                        "value": [
+                            "Manager"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_3",
+                    "label": "Worker Type",
+                    "seatable_column": "Worker type",
+                    "detail": "Worker type select karein",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Whatsapp Group Adding",
+                        "Social Media Performance",
+                        "Group Finding Team"
+                    ],
+                    "condition": {
+                        "field": "Select Your Desigination",
+                        "value": [
+                            "Manager"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_4",
+                    "label": "Worker Devices",
+                    "seatable_column": "Worker Devices",
+                    "detail": "Worker ka situation ke according device select karein",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "1 DEVICES ( 1 whatsapp number )",
+                        "1 DEVICES ( 2 whatsapp number )",
+                        "2 DEVICES ( 2 whatsapp number)",
+                        "2 DEVICES ( 3 whatsapp number )",
+                        "OR YOUR OPTION ISNT AVLB"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_10",
+                    "label": "Communication Platform Name",
+                    "seatable_column": "COMMUNICATION PLATFORM NAME",
+                    "detail": "",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Whatsapp",
+                        "Telegram",
+                        "Discord",
+                        "OtHER"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Whatsapp Group Adding"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_11",
+                    "label": "Whatsapp Number 1",
+                    "seatable_column": "Whatsapp Number 1",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "1 DEVICES ( 1 whatsapp number )",
+                            "1 DEVICES ( 2 whatsapp number )",
+                            "2 DEVICES ( 2 whatsapp number)",
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_12",
+                    "label": "Whatsapp Number 1 Age",
+                    "seatable_column": "Whatsapp Number 1 Age",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "1 DEVICES ( 1 whatsapp number )",
+                            "1 DEVICES ( 2 whatsapp number )",
+                            "2 DEVICES ( 2 whatsapp number)",
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_13",
+                    "label": "Whatsapp Number 2",
+                    "seatable_column": "Whatsapp Number 2",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "1 DEVICES ( 2 whatsapp number )",
+                            "2 DEVICES ( 2 whatsapp number)",
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_14",
+                    "label": "Whatsapp Number 2 Age",
+                    "seatable_column": "Whatsapp Number 2 Age",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "1 DEVICES ( 2 whatsapp number )",
+                            "2 DEVICES ( 2 whatsapp number)",
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_15",
+                    "label": "Whatsapp Number 3",
+                    "seatable_column": "Whatsapp Number 3",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_16",
+                    "label": "Whatsapp Number 3 Age",
+                    "seatable_column": "Whatsapp Number 3 Age",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "2 DEVICES ( 3 whatsapp number )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_7",
+                    "label": "Worker Devices",
+                    "seatable_column": "Worker Devices",
+                    "detail": "Worker ka situation ke according device select karein",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "OR YOUR OPTION ISNT AVLB",
+                        "Device 1 ( 1 SOCIAL MEDIA )",
+                        "Device 1 ( 2 SOCIAL MEDIA )",
+                        "Device 1 ( 3 SOCIAL MEDIA )",
+                        "Device 1 ( 4 SOCIAL MEDIA )",
+                        "Device 2 ( 1 SOCIAL MEDIA )",
+                        "Device 2 ( 2 SOCIAL MEDIA )",
+                        "Device 2 ( 3 SOCIAL MEDIA )",
+                        "Device 2 ( 4 SOCIAL MEDIA )"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_17",
+                    "label": "Communication Platform Name",
+                    "seatable_column": "COMMUNICATION PLATFORM NAME",
+                    "detail": "",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Whatsapp",
+                        "Telegram",
+                        "Discord",
+                        "OtHER"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Social Media Performance"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_18",
+                    "label": "1st facebook Account Aged",
+                    "seatable_column": "1st facebook Account Aged",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 1 SOCIAL MEDIA )",
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 1 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_19",
+                    "label": "1st Facebook Account Email",
+                    "seatable_column": "1st Facebook Account Email",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 1 SOCIAL MEDIA )",
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 1 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_20",
+                    "label": "1st facebook password",
+                    "seatable_column": "1st facebook password",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 1 SOCIAL MEDIA )",
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 1 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_21",
+                    "label": "2nd facebook Account Aged",
+                    "seatable_column": "2nd facebook Account Aged",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_22",
+                    "label": "2nd Facebook Account Email",
+                    "seatable_column": "2nd Facebook Account Email",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_23",
+                    "label": "2nd facebook password",
+                    "seatable_column": "2nd facebook password",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 2 SOCIAL MEDIA )",
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 2 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_24",
+                    "label": "3rd facebook Account Aged",
+                    "seatable_column": "3rd facebook Account Aged",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_25",
+                    "label": "3rd Facebook Account Email",
+                    "seatable_column": "3rd Facebook Account Email",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_26",
+                    "label": "3rd facebook password",
+                    "seatable_column": "3rd facebook password",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 3 SOCIAL MEDIA )",
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 3 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_27",
+                    "label": "4th facebook Account Aged",
+                    "seatable_column": "4th facebook Account Aged",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_28",
+                    "label": "4th Facebook Account Email",
+                    "seatable_column": "4th Facebook Account Email",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_29",
+                    "label": "4th facebook password",
+                    "seatable_column": "4th facebook password",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Worker Devices",
+                        "value": [
+                            "Device 1 ( 4 SOCIAL MEDIA )",
+                            "Device 2 ( 4 SOCIAL MEDIA )"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_30",
+                    "label": "Worker Devices",
+                    "seatable_column": "Worker Devices",
+                    "detail": "Worker ka situation ke according device select karein",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Persnol Laptop",
+                        "No Persnol laptop but can arrange",
+                        "No laptop"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Group Finding Team"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_31",
+                    "label": "Communication Platform Name",
+                    "seatable_column": "COMMUNICATION PLATFORM NAME",
+                    "detail": "yha wo communication platform select karay jha worker apsay baat karta ha and active rehta ha",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Whatsapp",
+                        "Telegram",
+                        "Discord",
+                        "OtHER"
+                    ],
+                    "condition": {
+                        "field": "Worker Type",
+                        "value": [
+                            "Group Finding Team"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_32",
+                    "label": "Contact Whatsapp Number",
+                    "seatable_column": "Contact Whatsapp Number",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Communication Platform Name",
+                        "value": [
+                            "Whatsapp"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_33",
+                    "label": "Contact Telegram Id",
+                    "seatable_column": "Contact Telegram Id",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Communication Platform Name",
+                        "value": [
+                            "Telegram"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_34",
+                    "label": "Contact Discord Username",
+                    "seatable_column": "Contact Discord Username",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Communication Platform Name",
+                        "value": [
+                            "Discord"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_35",
+                    "label": "Other Platform username",
+                    "seatable_column": "Other Platform username",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Communication Platform Name",
+                        "value": [
+                            "OtHER"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_36",
+                    "label": "Meeting Video",
+                    "seatable_column": "Meeting videos",
+                    "detail": "",
+                    "type": "file",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Select Your Desigination",
+                        "value": [
+                            "HR"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_37",
+                    "label": "Whatsapp Number",
+                    "seatable_column": "Whatsapp Number",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Select Your Desigination",
+                        "value": [
+                            "HR"
+                        ]
+                    }
+                },
+                {
+                    "id": "qd_38",
+                    "label": "Gender",
+                    "seatable_column": "Gender",
+                    "detail": "",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Male",
+                        "Female"
+                    ],
+                    "condition": {
+                        "field": "Select Your Desigination",
+                        "value": [
+                            "HR"
+                        ]
+                    }
+                }
+            ],
+            "questions_per_page": "1,2,10"
+        },
+        "sentiment": {
+            "title": "Contact Admin",
+            "access_token": "be4922bd4a106aee",
+            "cooldown_hours": 0,
+            "description": "This form helps us understand our team better and improve our workflow for new members.\r\nWe are here to help you in English, Urdu, Arabic, and Turkish. Kindly fill out the form honestly and in detail",
+            "questions_per_page": "5,1,5",
+            "questions": [
+                {
+                    "id": "q_0291532a",
+                    "label": "Name",
+                    "seatable_column": "Name",
+                    "detail": "",
+                    "type": "text",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false
+                },
+                {
+                    "id": "q_dd83ba6b",
+                    "label": "Gender",
+                    "seatable_column": "Gender",
+                    "detail": "",
+                    "type": "dropdown",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Male",
+                        "Female"
+                    ]
+                },
+                {
+                    "id": "q_7f617625",
+                    "label": "AGE",
+                    "seatable_column": "AGE",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false
+                },
+                {
+                    "id": "q_7e0fdeac",
+                    "label": "City",
+                    "seatable_column": "City",
+                    "detail": "",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Lahore",
+                        "Karachi",
+                        "Islamabad",
+                        "Peshawar",
+                        "Quetta",
+                        "Other"
+                    ]
+                },
+                {
+                    "id": "qs_10",
+                    "label": "Other City",
+                    "seatable_column": "KIndly write your City name",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "City",
+                        "value": [
+                            "Other"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_61735b29",
+                    "label": "Email",
+                    "seatable_column": "Email",
+                    "detail": "",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false
+                },
+                {
+                    "id": "qs_11",
+                    "label": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                    "seatable_column": "kIa ap or 7 question ka response de gye ?",
+                    "detail": "( Agar ap chatay ha ka hum apko future ma contact karay for good opertunity kindly give responce of more 7 question ) ",
+                    "type": "dropdown",
+                    "required": true,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Yes",
+                        "No"
+                    ]
+                },
+                {
+                    "id": "q_d16e383c",
+                    "label": "Social media job platform ",
+                    "seatable_column": "Jobs Platforms",
+                    "detail": "Sab sa ziada kon sa social media platform ma apnay job ki searching ki ha",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Instagram",
+                        "TikTok",
+                        "Facebook",
+                        "Other",
+                        "Telegram",
+                        "Other"
+                    ],
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_12",
+                    "label": "Social media job platform ( Other )",
+                    "seatable_column": "Platforms Name ( Other )",
+                    "detail": "kindly write the name of social media or platfrom na jha apnay bohat ziada jobs ka apply kia ha ",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Social media job platform",
+                        "value": [
+                            "Other"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_5d001b90",
+                    "label": "Conversation Platform ",
+                    "seatable_column": "Conversation Platform",
+                    "detail": "Zyada tar Managers and CEO  aap ko kis platform par move karte hain for communication —Telegram, WhatsApp, Messenger ya koi aur?",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Telegram",
+                        "Whatsapp",
+                        "Messenger",
+                        "Other"
+                    ],
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_13",
+                    "label": "Conversation Platform ( Other )",
+                    "seatable_column": "",
+                    "detail": "As a remote worker, aap ke liye kaunsa platform sab se zyada trusted hai?",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "Conversation Platform",
+                        "value": [
+                            "Other"
+                        ]
+                    }
+                },
+                {
+                    "id": "q_33ffdc23",
+                    "label": "Fishy Ads ",
+                    "seatable_column": "Fishy Ads",
+                    "detail": "Job search karte waqt aap kaunsi skills dekh kar apply karti hain, ya randomly apply karti hain? Kya aap “fishy ads” jaise “Ghar baithe 40k kamao, sirf 1 ghanta kaam” wali ads par attract hoti hain, ya kuch special keywords dekhti hain?",
+                    "type": "textarea",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_14",
+                    "label": "Detail and not Detail",
+                    "seatable_column": "Detail and not Detail",
+                    "detail": "Aksar platforms par job ki detail nahi hoti, sirf likha hota hai 'DM me for details'. Kya aap is type ki jobs me apply karti hain, ya sirf un jobs par jahan saari details pehle se di hoti hain?",
+                    "type": "textarea",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_15",
+                    "label": "Your Phone Name ",
+                    "seatable_column": "Your Phone Name",
+                    "detail": " Ap jon sa phone use kartay ha uska name likhay",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_16",
+                    "label": "Daily Online Time",
+                    "seatable_column": "Daily Online Time",
+                    "detail": "kindly select multi option and give us your exact time when u r search for job or using social media mostly ",
+                    "type": "dropdown",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "options": [
+                        "Subah 6 AM - 8 AM",
+                        "Subah 8 AM - 10 AM",
+                        "Subah 10 AM - 12 PM",
+                        "Dopehar 12 PM - 2 PM",
+                        "Dopehar 2 PM - 4 PM",
+                        "Dopehar 4 PM - 6 PM",
+                        "Sham 6 PM - 8 PM",
+                        "Sham 8 PM - 10 PM",
+                        "Raat 10 PM - 12 AM",
+                        "Raat 12 AM - 2 AM",
+                        "Raat 2 AM - 4 AM",
+                        "Raat 4 AM - 6 AM",
+                        "OTHER"
+                    ],
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                },
+                {
+                    "id": "qs_17",
+                    "label": "FB GROUP JOINED",
+                    "seatable_column": "FB GROUP JOINED",
+                    "detail": "Kindly add your 3 facebook group link jha sa ap work ki talash kartay ha ",
+                    "type": "text",
+                    "required": false,
+                    "multiple": false,
+                    "seatable_import": false,
+                    "condition": {
+                        "field": "KIA AP 7 OR QUESTIONS KA RESPONSE DEIN GE?",
+                        "value": [
+                            "Yes"
+                        ]
+                    }
+                }
+            ],
+            "popup_question": {
+                "id": "q_79289b63",
+                "label": "",
+                "seatable_column": "",
+                "detail": "",
+                "type": "text",
+                "options": [
+                    ""
+                ],
+                "required": false
+            }
+        }
+    }
+}

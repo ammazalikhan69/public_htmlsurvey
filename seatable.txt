@@ -1,0 +1,43 @@
+SeaTable Integration Details
+============================
+
+The survey system integrates with SeaTable using a two-step API process to securely transfer collected survey data to your specified tables.
+
+1. Configuration Storage:
+-------------------------
+The integration settings are stored in two separate JSON files:
+- `SURVEY/workers.json`: Stores credentials and table information for the Worker survey.
+- `SURVEY/sentiment.json`: Stores credentials and table information for the Sentiment survey.
+
+Each file contains:
+- `server_url`: The SeaTable server address (e.g., https://cloud.seatable.io).
+- `api_token`: Your unique API key for authorization.
+- `table_name`: The exact name of the table in your SeaTable base where data should be stored.
+
+2. Authentication Flow:
+-----------------------
+When a user submits a survey, the system:
+- Identifies the survey type.
+- Loads the matching configuration file.
+- Sends an authentication request to: `{server_url}/api/v2.1/dtable/app-access-token/`
+- Uses your `api_token` in the header: `Authorization: Token {api_token}`
+- Receives a temporary `access_token` and the `dtable_uuid` needed for the next step.
+
+3. Data Submission (Row Insertion):
+-----------------------------------
+Once authenticated, the system maps the survey questions to your SeaTable columns:
+- It iterates through the submitted form fields.
+- It identifies question labels using the `config.json` survey structure.
+- It prepares a JSON payload containing the `table_name` and a `row` object where keys are your SeaTable column names (Question Labels).
+- It sends a POST request to: `{server_url}/api/v2.1/dtables/{dtable_uuid}/rows/`
+- Authorized by the temporary token: `Authorization: Token {access_token}`
+
+4. Required SeaTable Setup:
+---------------------------
+For this to work, your SeaTable base must contain:
+- A table named 'Workers' and a table named 'Sentiment'.
+- Column names that match the survey Question Labels exactly (e.g., "Worker Type", "Overall Satisfaction").
+
+Code Reference (SURVEY/submit.php):
+-----------------------------------
+The core logic uses PHP cURL to perform these secure background requests, ensuring that your API keys are never exposed to the end-user while providing a seamless submission experience.
